@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+requests
+python-multipart
+sqlalchemy
+vaderSentiment
+langdetect
+faster-whisper
+rank-bm25
